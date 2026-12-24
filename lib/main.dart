@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:receipes/main.dart';
 import 'recipe.dart';
 void main() {
   runApp(const RecipeApp());
